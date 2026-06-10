@@ -1,0 +1,10 @@
+POST http://localhost:8080/orders
+Content-Type: application/json
+Idempotency-Key: teste-1
+
+{
+  "customerId": "c1",
+  "product": "book",
+  "quantity": 2,
+  "amount": 50.0
+}
